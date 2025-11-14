@@ -11,7 +11,7 @@ dotenv.config();
 const app = express();
 app.use(express.json({ limit: '2mb' }));
 app.use(cors({
-	origin: ['http://localhost:8000', 'http://127.0.0.1:8000'],
+	origin: true, // Allow all origins for public API access
 	methods: ['GET', 'POST', 'DELETE', 'OPTIONS'],
 	credentials: false
 }));
